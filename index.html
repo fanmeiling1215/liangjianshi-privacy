@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两件事 · 隐私政策与用户协议</title>
+<style>
+:root{--ink:#1f2430;--muted:#5f6672;--line:#e3e6ec;--brand:#534ab7;--bg:#f7f8fa;--card:#fff;--code:#f0f1f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 64px}
+header{text-align:center;padding:20px 0 8px}
+h1{font-size:22px;font-weight:600;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 28px}
+nav a{display:inline-block;padding:7px 13px;background:var(--card);border:1px solid var(--line);border-radius:20px;color:var(--brand);text-decoration:none;font-size:13px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 22px 8px;margin-bottom:20px;scroll-margin-top:16px}
+h2{font-size:18px;font-weight:600;margin:0 0 14px;padding-bottom:12px;border-bottom:2px solid var(--brand)}
+h3{font-size:15px;font-weight:600;margin:22px 0 8px}
+p{margin:10px 0}
+ul{margin:10px 0;padding-left:22px}
+li{margin:6px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#f4f3fd;border-left:3px solid var(--brand);border-radius:6px;color:var(--muted)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:13px;word-break:break-all}
+strong{font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f4f3fd;font-weight:600}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>两件事 · 隐私政策与用户协议</h1>
+<div class="sub">运营者：樊美灵 · 联系方式：250722764@qq.com · 更新于 2026-11-27</div>
+</header>
+<nav><a href="#privacy-gate">被监督端隐私协议</a><a href="#privacy-parent">监督端隐私协议</a><a href="#terms">用户协议</a></nav>
+<section id="privacy-gate"><h2>被监督端隐私协议</h2><p>更新日期：2026-11-26 适用版本：v1.5.1 及以上 运营者：<strong>樊美灵</strong> 联系方式：<strong>250722764@qq.com</strong></p>
+<blockquote>本协议说明本 App 如何处理您的信息。本 App <strong>不联网、无服务器、无账号注册</strong>，所有数据只保存在安装本 App 的手机本地。请在使用前完整阅读。</blockquote>
+<h3>一、我们不收集、不上传什么</h3>
+<ul><li>不采集姓名、手机号、身份证号、账号、设备唯一标识符、通讯录、短信内容、通话记录、位置信息。</li><li>不接入任何第三方统计、广告、推送或社交 SDK；不嵌入微信/QQ SDK。</li><li>App 未申请 <code>INTERNET</code> 权限，<strong>没有网络请求能力</strong>，不会把任何数据上传到服务器或云端。</li><li>不读取剪贴板内容（仅向剪贴板<strong>写入</strong>口令，见第四节）。</li></ul>
+<h3>二、本地处理的信息及用途</h3>
+<div class="tablewrap"><table><thead><tr><th>信息</th><th>获取方式</th><th>用途</th><th>是否上传</th></tr></thead><tbody><tr><td>已安装应用列表（包名、名称、分类）</td><td>应用列表权限，扫描本机应用</td><td>判断哪些应用属于游戏/短视频/追剧/浏览器，供设置管控名单</td><td>否，仅存本机</td></tr><tr><td>前台应用包名</td><td>使用情况访问 + 无障碍服务监听窗口状态变化</td><td>命中管控名单且闸门关闭时弹出拦截页；到点自动重锁</td><td>否，不记录屏幕文字、不上传使用记录</td></tr><tr><td>任务内容（每天两件事）</td><td>您或监督人通过口令导入/本机录入</td><td>显示今日任务、判定是否达标</td><td>否</td></tr><tr><td>凭证照片 / 视频</td><td>您主动拍照、录像或从相册选择</td><td>作为完成凭证供监督人审核</td><td>否，文件保存在 App 私有目录 <code>files/proofs/</code>；只有您主动点击分享时才会经系统分享发送到微信</td></tr><tr><td>凭证缩略图</td><td>从上述凭证自动压缩生成（最长边约 160 像素）</td><td>随完成回执口令一起发给监督人快速核对</td><td>随口令文本经微信发送，不经我们的服务器</td></tr><tr><td>监督密码 / 临时码</td><td>首次启动时由您本人设置；家长下发的临时码</td><td>验证监督人权限</td><td>否；密码只保存随机盐 + SHA-256 散列，不存明文</td></tr><tr><td>解锁口令使用记录</td><td>导入解锁口令时自动记录口令文本</td><td>防止同一条口令被重复使用或历史口令重放开门</td><td>否</td></tr></tbody></table></div>
+<p>无障碍服务的配置声明为 <code>canRetrieveWindowContent=false</code>：它只接收"窗口状态变化"事件并取得前台包名，<strong>不读取屏幕文字内容、不截屏、不代您点击</strong>。</p>
+<h3>三、数据存放与删除</h3>
+<ul><li>所有状态保存在 App 私有 <code>SharedPreferences</code>（<code>two_things_gate</code>）及私有文件目录，声明 <code>allowBackup=false</code>，不参与云备份。</li><li>应用内不提供清空入口（防止误删累计天数/等级/密码）。如需彻底删除，<strong>卸载本 App</strong> 即可，卸载会清除上述全部数据。</li><li>本 App 没有账号体系，因此不存在"服务器端账号删除"；数据只在您这台手机上。</li></ul>
+<h3>四、剪贴板与系统分享</h3>
+<ul><li>为方便把口令发给监督人，生成口令时会<strong>把口令文本复制到系统剪贴板</strong>（只写不读）。复制到剪贴板的内容可被同一设备上其他应用读取，请及时发送并注意保管。</li><li>点击"📤 发送高清凭证到微信"时，会调用 Android 系统分享面板，把凭证原文件通过 <code>FileProvider</code> 临时授权给所选应用（如微信）。发送目标由您选择，我们无法控制接收方对文件的使用。</li></ul>
+<h3>五、口令机制的安全边界</h3>
+<p>口令格式为 <code>TT2.</code> 开头的文本，校验码只用于发现复制不完整或手抖输错，<strong>不是加密签名</strong>。技术能力较强的使用者可能自行构造口令。若需更高防伪造强度，需要引入服务端签名与一次性码，当前版本为离线家庭自用场景设计。</p>
+<h3>六、儿童个人信息</h3>
+<p>本 App 由监护人安装、设置密码并监督使用，<strong>不面向不满十四周岁儿童独立注册或使用</strong>，不收集儿童身份信息、不画像、不向第三方提供。监护人应自行保管密码与密保答案。</p>
+<h3>七、第三方共享</h3>
+<p>除您主动通过系统分享把凭证/口令发送给微信等应用外，我们不向任何第三方共享信息。应用依赖仅为 AndroidX / Material 等官方基础库。</p>
+<h3>八、协议更新</h3>
+<p>协议更新将随新版本发布并在更新说明中提示。继续使用即视为接受更新后的协议。</p>
+<h3>九、联系方式</h3>
+<p>对隐私政策有异议或需要咨询，请联系：<strong>250722764@qq.com</strong>。</p></section><section id="privacy-parent"><h2>监督端隐私协议</h2><p>更新日期：2026-11-26 适用版本：v1.3.1 及以上 运营者：<strong>樊美灵</strong> 联系方式：<strong>250722764@qq.com</strong></p>
+<blockquote>本协议说明本 App 如何处理您的信息。监督端安装在家长/监督人手机上，<strong>不联网、无服务器、无账号注册</strong>，与被监督端通过微信传递的口令协同，数据只保存在本机。</blockquote>
+<h3>一、权限与收集情况（最小必要）</h3>
+<ul><li>本 App <strong>未申请任何用户权限</strong>（无网络、无存储、无相机、无应用列表权限）。</li><li>不采集姓名、手机号、身份证号、账号、设备标识符、位置、通讯录、短信、通话记录。</li><li>不接入任何第三方统计、广告、推送或社交 SDK；不嵌入微信/QQ SDK。</li><li>未申请 <code>INTERNET</code> 权限，<strong>没有网络请求能力</strong>，不会上传任何数据。</li></ul>
+<h3>二、本地保存的信息及用途</h3>
+<div class="tablewrap"><table><thead><tr><th>信息</th><th>获取方式</th><th>用途</th><th>是否上传</th></tr></thead><tbody><tr><td>下发 today 的两件事</td><td>您手动输入</td><td>生成任务口令发给孩子</td><td>否</td></tr><tr><td>收到的完成回执</td><td>您粘贴孩子发来的回执口令</td><td>核对两件事完成情况</td><td>否</td></tr><tr><td>回执附带的凭证缩略图</td><td>口令内附带（最长边约 160 像素）</td><td>快速核对是哪件事的凭证</td><td>随口令经微信传来，不经我们的服务器</td></tr><tr><td>高清原图 / 视频</td><td>您主动从系统相册/文件选择器选取</td><td>在本机放大审核；App 不复制、不上传这些文件</td><td>否</td></tr><tr><td>设定的解锁截止时刻、临时码</td><td>您操作时输入</td><td>生成解锁口令发给孩子</td><td>否</td></tr><tr><td>监督密码</td><td>首次启动由您自行设置</td><td>保护下发/审核/解锁等监督人操作</td><td>否；只存随机盐 + SHA-256 散列，不存明文</td></tr><tr><td>密保问题与答案</td><td>首次启动设置，忘记密码时使用</td><td>本机找回监督密码</td><td>否；问题明文保存以便展示，答案只存随机盐 + SHA-256 散列</td></tr><tr><td>失败次数与冷却时间</td><td>输错密码/密保时自动记录</td><td>连续 5 次错误锁定 60 秒，防止暴力尝试</td><td>否</td></tr></tbody></table></div>
+<p>系统文件选择器（<code>ACTION_OPEN_DOCUMENT</code>）由您主动触发，App 仅取得所选文件的临时读取权限用于当次查看；对部分文件源会尝试取得持久读取授权以便再次打开，<strong>不会上传、不会复制到 App 私有目录</strong>。</p>
+<h3>三、剪贴板与口令</h3>
+<ul><li>为方便把口令发给孩子，生成口令时会<strong>把文本复制到系统剪贴板</strong>（只写不读）。剪贴板内容可能被同机其他应用读取，请及时发送并注意保管。</li><li>口令为 <code>TT2.</code> 开头文本，校验码仅用于发现复制不完整，<strong>不是加密签名</strong>；离线家庭场景下，懂技术的使用者可能自行构造口令。</li></ul>
+<h3>四、数据存放与删除</h3>
+<ul><li>数据保存在 App 私有 <code>SharedPreferences</code>（<code>two_things_parent</code>），声明 <code>allowBackup=false</code>，不参与云备份。</li><li>无账号体系，不存在服务器端账号删除。<strong>卸载本 App</strong> 即清除全部本地数据（任务、回执、解锁记录、密码与密保）。</li><li>卸载或清除数据会导致监督密码/密保一并丢失，请提前牢记。</li></ul>
+<h3>五、儿童个人信息</h3>
+<p>本 App 仅供监护人使用，不面向儿童，不收集儿童身份信息、不画像、不向第三方提供。</p>
+<h3>六、第三方共享</h3>
+<p>除您主动通过微信发送口令外，我们不向任何第三方共享信息。应用依赖仅为 AndroidX / Material 等官方基础库。</p>
+<h3>七、协议更新</h3>
+<p>协议更新将随新版本发布并在更新说明中提示。继续使用即视为接受更新后的协议。</p>
+<h3>八、联系方式</h3>
+<p>对隐私政策有异议或需要咨询，请联系：<strong>250722764@qq.com</strong>。</p></section><section id="terms"><h2>用户协议</h2><p>更新日期：2026-11-26 适用版本：被监督端 v1.5.1 / 监督端 v1.3.1 及以上 运营者：<strong>樊美灵</strong> 联系方式：<strong>250722764@qq.com</strong></p>
+<blockquote>请监护人（监督人）在被监督人手机上安装使用前完整阅读本协议。使用本软件即表示您已阅读并同意本协议及两端各自的《隐私协议》。</blockquote>
+<h3>一、产品定位</h3>
+<p>「两件事」是一套<strong>家庭自律协作工具</strong>，由两个独立 App 组成：</p>
+<ul><li><strong>被监督端</strong>（孩子手机）：管理"今天只做两件事"，未达标前娱乐应用被闸门锁住；完成后由监督人确认并设定"解锁到几点几分"，到点自动重新上锁。</li><li><strong>监督端</strong>（家长手机）：下发两件事、审核凭证、设定解锁时刻、发解锁口令。</li></ul>
+<p>两端不联网、不注册、无服务器，通过您用微信复制粘贴的 <code>TT2.</code> 口令协同。</p>
+<h3>二、使用前提与监护人责任</h3>
+<p>1. 本工具<strong>仅供家庭内部、经被监督人知情同意的自律场景使用</strong>。请在安装前与孩子说明规则，并取得其理解与配合。 2. 监督密码、密保答案由监护人自行设置并妥善保管；因遗忘密码、密保答案导致无法进入或被锁定的后果由监护人承担。 3. 请理性设定目标与解锁时间，不得用于过度限制、监视私人通信或其他违反法律、公序良俗的用途。 4. 本工具不是"防沉迷"的法定替代方案，也不保证在所有机型/场景下都无法绕过；请配合沟通与陪伴。</p>
+<h3>三、账号与数据</h3>
+<p>1. 本软件<strong>没有账号体系</strong>，所有数据（任务、天数、等级、豁免卡、密码散列、凭证文件）仅保存在各自手机本地。 2. 卸载 App 或清除数据会导致数据不可恢复地丢失；应用内不提供清空入口以防误删。 3. 数据不会上传服务器，也不向第三方共享；详见两端《隐私协议》。 4. 口令通过微信发送，微信消息的留存与传播由微信及您的操作决定，我们无法控制。</p>
+<h3>四、口令机制的安全边界</h3>
+<p>口令的校验码用于发现复制不完整，<strong>不是加密签名</strong>。技术能力较强的使用者可能自行构造口令。本软件按离线家庭自用场景设计，不承诺抵御 root、逆向、系统级绕过或故意破坏。</p>
+<h3>五、知识产权</h3>
+<p>软件名称、界面设计、文档与代码的著作权归运营者所有。仅供合法购买/获得安装包的用户在自有设备上使用，不得反编译、二次分发或用于商业运营，除非获得书面授权。</p>
+<h3>六、免责声明</h3>
+<p>1. 在法律法规允许范围内，因设备兼容性、系统权限策略、ROM 限制、无障碍服务被系统回收、卸载重装、设备丢失等原因导致的规则失效或数据丢失，运营者不承担责任。 2. 本软件不采集、不上传个人信息；因用户自行分享口令或凭证导致的泄露，由用户自行承担。 3. 本协议不排除法律规定不可免除的责任。</p>
+<h3>七、协议变更</h3>
+<p>协议更新随新版本发布并在更新说明中提示；继续使用即视为接受更新后的协议。</p>
+<h3>八、联系方式</h3>
+<p><strong>250722764@qq.com</strong></p></section>
+<footer>本页面为「两件事」系列 App 的公开协议页。App 不联网、无服务器，所有数据仅保存在本机。</footer>
+</div>
+</body>
+</html>
